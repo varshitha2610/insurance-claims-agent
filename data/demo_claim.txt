@@ -1,0 +1,14 @@
+Policy Number: POL123456
+Policyholder Name: John Smith
+Effective Dates: 01/01/2026 - 01/01/2027
+Date: 01/02/2026
+Time: 10:30 AM
+Location: Hyderabad
+Description: Minor collision with roadside barrier
+Claimant: John Smith
+Asset Type: Car
+Asset ID: CAR7788
+Estimated Damage: 18000
+Claim Type: vehicle
+Attachments: photos
+Initial Estimate: 18000

@@ -1,0 +1,15 @@
+{
+    "extractedFields": {
+        "policy_number": "POL123456",
+        "policyholder_name": "John Smith",
+        "date": "01/02/2026",
+        "time": "10:30 AM",
+        "location": "Hyderabad",
+        "description": "Minor collision with roadside barrier",
+        "claim_type": "vehicle",
+        "estimated_damage": 18000
+    },
+    "missingFields": [],
+    "recommendedRoute": "Fast Track",
+    "reasoning": "Low value claim"
+}
